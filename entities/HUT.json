@@ -1,0 +1,14 @@
+{
+  "id": "HUT",
+  "name": "Hut 8",
+  "x": 340,
+  "y": 750,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "AB",
+      "governmentAction": false,
+      "description": "Hut 8 handed over mining equipment for an 80% stake."
+    }
+  ]
+}

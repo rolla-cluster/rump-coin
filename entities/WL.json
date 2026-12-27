@@ -1,0 +1,19 @@
+{
+  "id": "WL",
+  "name": "World Liberty",
+  "x": 340,
+  "y": 410,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "MGX",
+      "governmentAction": false,
+      "description": "USD1 was chosen for the deal, so World Liberty can earn interest on the reserves. It says MGX chose USD1 on merit."
+    },
+    {
+      "targetId": "ALT",
+      "governmentAction": false,
+      "description": "A $1.5B deal reportedly sent $500M to a Trump-family entity and $90M to a Witkoff family one. ALT5 stock later fell about 94%."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "BIN",
+  "name": "Binance",
+  "x": 200,
+  "y": 590,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "WL",
+      "governmentAction": false,
+      "description": "Binance listed USD1 early and promoted it with yields of up to 20%."
+    },
+    {
+      "targetId": "CZ",
+      "governmentAction": false,
+      "description": "Zhao founded Binance."
+    }
+  ]
+}

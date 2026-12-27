@@ -1,0 +1,14 @@
+{
+  "id": "DRW",
+  "name": "DRW / Don Wilson",
+  "x": 950,
+  "y": 90,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "TM",
+      "governmentAction": false,
+      "description": "Don Wilson invested in Trump Media’s bitcoin raise. His company denies any link to the SEC dismissal."
+    }
+  ]
+}

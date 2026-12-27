@@ -1,0 +1,14 @@
+{
+  "id": "C89",
+  "name": "1789 Capital",
+  "x": 950,
+  "y": 500,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "VU",
+      "governmentAction": false,
+      "description": "1789 invested in Vulcan shortly before its government partnership."
+    }
+  ]
+}

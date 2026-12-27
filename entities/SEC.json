@@ -1,0 +1,34 @@
+{
+  "id": "SEC",
+  "name": "SEC",
+  "x": 440,
+  "y": 280,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "SUN",
+      "governmentAction": true,
+      "description": "After Trump took office, the SEC dismissed its claims against Sun and settled with his company."
+    },
+    {
+      "targetId": "BIN",
+      "governmentAction": true,
+      "description": "The SEC dropped its lawsuit against Binance."
+    },
+    {
+      "targetId": "DRW",
+      "governmentAction": true,
+      "description": "Weeks earlier, the SEC case against Wilson’s Cumberland was dismissed."
+    },
+    {
+      "targetId": "CDC",
+      "governmentAction": true,
+      "description": "The SEC closed its investigation without action."
+    },
+    {
+      "targetId": "EX",
+      "governmentAction": true,
+      "description": "Cases against Coinbase, Kraken, Gemini and others were dropped."
+    }
+  ]
+}

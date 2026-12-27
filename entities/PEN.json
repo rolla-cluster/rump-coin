@@ -1,0 +1,19 @@
+{
+  "id": "PEN",
+  "name": "Pentagon",
+  "x": 930,
+  "y": 620,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "VU",
+      "governmentAction": true,
+      "description": "The government backed Vulcan. ProPublica reported a White House call pushing the deal; 1789 says it stays out of that."
+    },
+    {
+      "targetId": "FO",
+      "governmentAction": true,
+      "description": "The company holds $24M in Pentagon contracts, which Wired reported were not new."
+    }
+  ]
+}

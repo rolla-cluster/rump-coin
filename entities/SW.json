@@ -1,0 +1,19 @@
+{
+  "id": "SW",
+  "name": "Steve Witkoff",
+  "x": 380,
+  "y": 160,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "WL",
+      "governmentAction": false,
+      "description": "Witkoff’s family co-founded World Liberty with the Trumps. The company says Steve Witkoff has since divested."
+    },
+    {
+      "targetId": "GOV",
+      "governmentAction": true,
+      "description": "Steve Witkoff serves as special envoy to the Middle East."
+    }
+  ]
+}

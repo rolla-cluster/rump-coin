@@ -1,0 +1,19 @@
+{
+  "id": "TAH",
+  "name": "Sheikh Tahnoon",
+  "x": 90,
+  "y": 430,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "WL",
+      "governmentAction": false,
+      "description": "Tahnoon agreed to pay $500M for 49% of World Liberty four days before inauguration, kept secret until the Wall Street Journal reported it."
+    },
+    {
+      "targetId": "MGX",
+      "governmentAction": false,
+      "description": "Tahnoon chairs MGX."
+    }
+  ]
+}
