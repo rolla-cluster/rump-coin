@@ -1,0 +1,19 @@
+{
+  "id": "CFTC",
+  "name": "CFTC",
+  "x": 700,
+  "y": 280,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "CDC",
+      "governmentAction": true,
+      "description": "The CFTC filed a brief on Crypto.com’s side in a prediction market case."
+    },
+    {
+      "targetId": "PM",
+      "governmentAction": true,
+      "description": "Trump’s CFTC chair backs a theory that lets these markets operate; he denies favoritism."
+    }
+  ]
+}

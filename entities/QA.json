@@ -1,0 +1,19 @@
+{
+  "id": "QA",
+  "name": "Qatar",
+  "x": 740,
+  "y": 50,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "GOV",
+      "governmentAction": true,
+      "description": "Qatar offered a $400M jet; the US sold or approved billions in arms to Qatar."
+    },
+    {
+      "targetId": "T",
+      "governmentAction": false,
+      "description": "The Trump family business struck a golf course deal in Qatar."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "EX",
+  "name": "Crypto exchanges",
+  "x": 920,
+  "y": 290,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "T",
+      "governmentAction": false,
+      "description": "Several exchanges gave to the campaign or inauguration, or backed the parade or ballroom."
+    }
+  ]
+}

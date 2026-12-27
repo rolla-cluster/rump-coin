@@ -1,0 +1,24 @@
+{
+  "id": "ER",
+  "name": "Eric Trump",
+  "x": 700,
+  "y": 610,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "FO",
+      "governmentAction": false,
+      "description": "Eric Trump is strategy adviser to the robot maker."
+    },
+    {
+      "targetId": "SPAC",
+      "governmentAction": false,
+      "description": "Also an adviser, with a potential large payout."
+    },
+    {
+      "targetId": "AB",
+      "governmentAction": false,
+      "description": "Eric Trump co-owns American Bitcoin."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "OCC",
+  "name": "OCC",
+  "x": 250,
+  "y": 270,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "WL",
+      "governmentAction": true,
+      "description": "The OCC gave World Liberty bank charter approval. The company says career staff handled it."
+    },
+    {
+      "targetId": "CDC",
+      "governmentAction": true,
+      "description": "Crypto.com received provisional trust bank approval."
+    }
+  ]
+}

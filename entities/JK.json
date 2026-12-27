@@ -1,0 +1,14 @@
+{
+  "id": "JK",
+  "name": "Jared Kushner",
+  "x": 210,
+  "y": 140,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "GOV",
+      "governmentAction": true,
+      "description": "Kushner has acted as an envoy without the disclosure and divestment duties the video says an official title would bring."
+    }
+  ]
+}

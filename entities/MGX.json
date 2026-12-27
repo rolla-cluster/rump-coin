@@ -1,0 +1,14 @@
+{
+  "id": "MGX",
+  "name": "MGX",
+  "x": 90,
+  "y": 520,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "BIN",
+      "governmentAction": false,
+      "description": "MGX invested $2B in Binance, paid in World Liberty’s USD1."
+    }
+  ]
+}

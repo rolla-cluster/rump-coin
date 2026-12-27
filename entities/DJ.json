@@ -1,0 +1,29 @@
+{
+  "id": "DJ",
+  "name": "Don Jr.",
+  "x": 760,
+  "y": 510,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "PM",
+      "governmentAction": false,
+      "description": "Trump Jr. advises both companies. (The video says he is on both boards; their roles for him are better described as advisory.)"
+    },
+    {
+      "targetId": "C89",
+      "governmentAction": false,
+      "description": "Trump Jr. is a partner at 1789 Capital."
+    },
+    {
+      "targetId": "SPAC",
+      "governmentAction": false,
+      "description": "Adviser to a shell company that said it would seek targets benefiting from government incentives. Some of that language was later removed."
+    },
+    {
+      "targetId": "AB",
+      "governmentAction": false,
+      "description": "Trump Jr. co-owns American Bitcoin."
+    }
+  ]
+}

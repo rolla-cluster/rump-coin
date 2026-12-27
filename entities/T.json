@@ -1,0 +1,49 @@
+{
+  "id": "T",
+  "name": "Donald Trump",
+  "x": 550,
+  "y": 400,
+  "image": "images/donald-trump-official-portrait.jpg",
+  "connections": [
+    {
+      "targetId": "MC",
+      "governmentAction": false,
+      "description": "Trump launched $TRUMP two days before inauguration and later hosted a dinner for top holders. The White House says he follows conflict laws."
+    },
+    {
+      "targetId": "WL",
+      "governmentAction": false,
+      "description": "The family created World Liberty before the 2024 election; its revenue flows partly to them."
+    },
+    {
+      "targetId": "JK",
+      "governmentAction": false,
+      "description": "Kushner is Trump’s son-in-law."
+    },
+    {
+      "targetId": "CZ",
+      "governmentAction": true,
+      "description": "Trump pardoned Zhao. Trump says he does not know him; Zhao says he did nothing to get it."
+    },
+    {
+      "targetId": "TM",
+      "governmentAction": false,
+      "description": "Trump’s revocable trust largely owns Trump Media. He posts on its platform about stocks bought for his accounts; his office says others did the buying."
+    },
+    {
+      "targetId": "DJ",
+      "governmentAction": false,
+      "description": "Father and son."
+    },
+    {
+      "targetId": "ER",
+      "governmentAction": false,
+      "description": "Father and son."
+    },
+    {
+      "targetId": "PM",
+      "governmentAction": true,
+      "description": "Trump posted that the prediction market industry should be protected."
+    }
+  ]
+}

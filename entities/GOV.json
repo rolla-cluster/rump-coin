@@ -1,0 +1,14 @@
+{
+  "id": "GOV",
+  "name": "US government",
+  "x": 560,
+  "y": 100,
+  "image": "images/us-government-building-columns.svg",
+  "connections": [
+    {
+      "targetId": "TAH",
+      "governmentAction": true,
+      "description": "The UAE won approval for advanced AI chips it had long sought. World Liberty denies any quid pro quo."
+    }
+  ]
+}

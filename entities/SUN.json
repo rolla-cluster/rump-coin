@@ -1,0 +1,14 @@
+{
+  "id": "SUN",
+  "name": "Justin Sun",
+  "x": 90,
+  "y": 330,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "WL",
+      "governmentAction": false,
+      "description": "Sun invested $75M while facing SEC fraud charges and became an adviser. He later fell out with the company; both sides are suing."
+    }
+  ]
+}

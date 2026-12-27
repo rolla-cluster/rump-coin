@@ -1,0 +1,14 @@
+{
+  "id": "SA",
+  "name": "Saudi PIF",
+  "x": 70,
+  "y": 60,
+  "image": "images/entity-placeholder.svg",
+  "connections": [
+    {
+      "targetId": "JK",
+      "governmentAction": false,
+      "description": "Saudi Arabia’s investment fund put $2B into Kushner’s fund, Affinity, which has reportedly sought to raise more."
+    }
+  ]
+}
